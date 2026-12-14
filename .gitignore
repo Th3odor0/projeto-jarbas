@@ -1,0 +1,37 @@
+
+# Credenciais e configurações privadas
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Configurações de editores
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Dados pessoais de áudio e treinamento
+wakeword_data/
+teste_audio.wav
+
+# Dados pessoais de áudio e treinamento
+wakeword_data/
+teste_audio.wav
+
+# Modelo pessoal de reconhecimento de voz
+models/jarbas_verifier.joblib
